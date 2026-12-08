@@ -34,3 +34,22 @@ describe("Vietnam risk workspace",()=>{
     expect(await screen.findByText("Không lấy được dữ liệu")).toBeVisible();
   });
 });
+
+it("creates a real-data JSON dossier through the guided form, omitting blanks and retaining zero",()=>{
+  render(<VietnamRisk/>);
+  fireEvent.click(screen.getByRole("button",{name:"Tạo hồ sơ thực"}));
+  const fill=(label:string,value:string)=>fireEvent.change(screen.getByLabelText(label),{target:{value}});
+  fill("Tên pháp lý / mã chứng khoán","Fictional test issuer");
+  fill("Ngày chốt thông tin","2026-04-01");
+  fill("Bắt đầu kỳ","2025-01-01");
+  fill("Kết thúc kỳ","2025-12-31");
+  fill("Tên tài liệu","Report");
+  fill("URL tài liệu HTTPS","https://example.invalid/report");
+  fill("Ngày công bố","2026-03-31");
+  fill("Nợ nhóm 3–5","0");
+  fill("Nợ nhóm 3–5 - trang/mục kỳ 1","Note 8");
+  fireEvent.click(screen.getByRole("button",{name:"Tạo JSON để phân tích"}));
+  const parsed=JSON.parse((screen.getByLabelText("Hồ sơ JSON") as HTMLTextAreaElement).value);
+  expect(parsed.demo).toBe(false);
+  expect(parsed.periods[0].facts).toEqual([{metric:"npl",value:"0",unit:"million_vnd",source_id:"S1",section:"Note 8"}]);
+});

@@ -28,3 +28,13 @@ class VietnamSourcesTool(BaseTool):
     parameters={"type":"object","properties":{}}
     def execute(self,**kwargs):
         return json.dumps({"sources":SOURCES},ensure_ascii=False)
+
+class VietnamMacroTool(BaseTool):
+    name="vietnam_macro_annual"
+    description="Retrieve public annual World Bank WDI GDP, CPI, average VND/USD exchange rate and private credit for Vietnam, with provenance and missing-data status. Not daily SBV data."
+    repeatable=True
+    is_readonly=True
+    parameters={"type":"object","properties":{}}
+    def execute(self, **kwargs):
+        from src.vietnam_risk.macro import fetch_macro
+        return json.dumps(fetch_macro(),ensure_ascii=False)

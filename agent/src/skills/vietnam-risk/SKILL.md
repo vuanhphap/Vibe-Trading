@@ -18,6 +18,6 @@ Company input metrics: assets, liabilities, equity, current_assets, current_liab
 
 Report separately: verified source facts, derived calculations, screening signals, evidence references, missing data, alternative explanations, checks for a human. The tool's thresholds are provisional heuristics, not official regulatory limits, PD or credit grades. Never present the gross loan/deposit proxy as regulatory LDR; no CAR/LCR/NSFR without full applicable components and authoritative methodology.
 
-For macro, distinguish observation dates, publication dates and retrieval dates, annual World Bank indicators versus NHNN daily FX and interbank series. Check most recent data and revisions; do not interpolate missing observations as zero.
+Call vietnam_macro_annual for annual WDI indicators. For macro, distinguish observation dates, publication dates and retrieval dates, annual World Bank indicators versus NHNN daily FX and interbank series. Check most recent data and revisions; do not interpolate missing observations as zero.
 
 Use the existing financial research artifact tool to save the report and source links when asked. Never connect broker or perform orders for this workflow. Do not upload bank customer/counterparty internal records to a public repo or an external LLM without separate lawful approval.

@@ -1,5 +1,6 @@
 import { useState, useRef } from "react";
 import { request } from "@/lib/api";
+import { VietnamCaseEditor } from "./VietnamCaseEditor";
 import { AlertTriangle, Download, ExternalLink, FileUp, Landmark, Loader2, RefreshCw, ShieldCheck } from "lucide-react";
 
 type Evidence = {metric:string; value:string; source_id:string; section:string; url:string; period_end?:string};
@@ -22,6 +23,7 @@ function Link({url,children}:{url:string;children:React.ReactNode}) {
 }
 export function VietnamRisk() {
   const [raw,setRaw]=useState("");
+  const [editor,setEditor]=useState(false);
   const [result,setResult]=useState<Result|null>(null);
   const [report,setReport]=useState("");
   const [macro,setMacro]=useState<Macro|null>(null);
@@ -38,7 +40,7 @@ export function VietnamRisk() {
   const clear=()=>{setResult(null);setReport("");};
   const template=(kind:string)=>run("template",async()=>{
     const data=await request<unknown>("/api/vietnam-risk/template?kind="+kind);
-    setRaw(JSON.stringify(data,null,2));clear();
+    setRaw(JSON.stringify(data,null,2));clear();setEditor(false);
   });
   const analyze=()=>run("analyze",async()=>{
     clear();
@@ -66,6 +68,7 @@ export function VietnamRisk() {
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2"><h2 className="font-semibold">01 / Nhập hồ sơ chuẩn hóa</h2><span className="text-xs text-muted-foreground">JSON · triệu VND · tối đa 200 KB</span></div>
         <p className="mb-3 text-sm text-muted-foreground">Tải mẫu giả lập để kiểm tra. Khi nhập hồ sơ thực, thay toàn bộ dữ liệu và nguồn, đặt demo=false. Không nhập dữ liệu nội bộ nếu chưa được phép.</p>
         <div className="mb-3 flex flex-wrap gap-2">
+          <button className={button} disabled={!!busy} onClick={()=>setEditor(v=>!v)}>Tạo hồ sơ thực</button>
           <button className={button} disabled={!!busy} onClick={()=>void template("bank")}>Mẫu ngân hàng</button>
           <button className={button} disabled={!!busy} onClick={()=>void template("company")}>Mẫu doanh nghiệp</button>
           <button className={button} disabled={!!busy} onClick={()=>fileRef.current?.click()}><FileUp size={15}/> Nhập JSON</button>
@@ -75,6 +78,7 @@ export function VietnamRisk() {
             void run("file",async()=>{if(f.size>200000)throw new Error("Tệp lớn hơn 200 KB");setRaw(await f.text());clear();});
           }}/>
         </div>
+        {editor&&<VietnamCaseEditor onClose={()=>setEditor(false)} onCreate={v=>{setRaw(v);clear();setEditor(false);}}/>}
         <textarea aria-label="Hồ sơ JSON" spellCheck={false} value={raw} disabled={!!busy} onChange={e=>{setRaw(e.target.value);clear();}} placeholder="Chọn mẫu hoặc nhập hồ sơ JSON…" className="min-h-48 w-full resize-y rounded-lg border border-border bg-background p-3 font-mono text-xs leading-relaxed" rows={raw?8:5}/>
         <div className="mt-3 flex justify-end"><button onClick={()=>void analyze()} disabled={!raw.trim()||!!busy} className="rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground disabled:opacity-50">Phân tích hồ sơ</button></div>
       </section>

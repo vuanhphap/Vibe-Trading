@@ -8,11 +8,11 @@ artifact infrastructure remain intact. Original MIT license and attribution rema
 No changes to brokers, order gates, execution, strategy runner or permissions.
 
 **What is implemented:** bilingual upstream navigation, Vietnamese workspace
-at /vietnam-risk, authenticated endpoints, normalized JSON dossiers, exact-decimal
+at /vietnam-risk, authenticated endpoints, guided form and normalized JSON dossiers, exact-decimal
 screening, evidence per metric, missing-data state, relation hypotheses, report
 download, reproducibility hash, two explicitly synthetic fixtures and real annual
 World Bank WDI retrieval. The existing agent can use vietnam_risk_screen and
-vietnam_research_sources with the vietnam-risk skill. Report export is local;
+vietnam_research_sources and vietnam_macro_annual with the vietnam-risk skill. Report export is local;
 the existing research-artifact workflow can save and version a report separately.
 
 ## Reviewed architecture
