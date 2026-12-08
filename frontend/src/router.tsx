@@ -41,6 +41,8 @@ const OptionsLab = lazy(() =>
   import("@/pages/OptionsLab").then((m) => ({ default: m.OptionsLab })),
 );
 
+const VietnamRisk = lazy(() => import("@/pages/VietnamRisk").then((m) => ({ default: m.VietnamRisk })));
+
 function PageLoader() {
   return (
     <div className="flex h-[60vh] items-center justify-center text-muted-foreground">
@@ -68,6 +70,7 @@ export const router = createBrowserRouter([
       { path: "/scheduled", element: wrap(Scheduled) },
       { path: "/reports", element: wrap(Reports) },
       { path: "/research-artifacts", element: wrap(ResearchArtifacts) },
+      { path: "/vietnam-risk", element: wrap(VietnamRisk) },
       { path: "/research-lab", element: wrap(ResearchLab) },
       { path: "/paper-trading", element: wrap(PaperTrading) },
       { path: "/portfolio", element: wrap(Portfolio) },

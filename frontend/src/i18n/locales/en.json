@@ -34,6 +34,7 @@
     "howTo": "How to use {{feature}}",
     "startResearch": "Start with the research assistant",
     "descriptions": {
+      "vietnamRisk": "Evidence-linked analysis of Vietnamese banks and companies",
       "agent": "Ask a research question or describe a strategy in your own words.",
       "reports": "Review and compare completed backtests.",
       "researchArtifacts": "Save and reuse evidence-backed analyses across sessions.",
@@ -48,6 +49,7 @@
       "researchLab": "Test trading costs, frozen out-of-sample parameters, factor definitions and saved research evidence."
     },
     "instructions": {
+      "vietnamRisk": "Nhập hồ sơ JSON có nguồn và kỳ báo cáo, sau đó chọn Phân tích hồ sơ. Ngưỡng là tín hiệu nghiên cứu, không phải kết luận pháp lý.",
       "reports": "Ask the research assistant to backtest a strategy first, then open its results here. Download PDFs and other chat-generated documents from the original conversation.",
       "researchArtifacts": "Search previous analyses, open any revision, or create a linked revision with new evidence. Older conclusions stay unchanged.",
       "portfolio": "Add and enable an account source, then refresh its holdings. This page provides a read-only account overview.",
@@ -68,6 +70,7 @@
     "scheduled": "Scheduled research",
     "reports": "Backtest reports",
     "researchArtifacts": "Research artifacts",
+    "vietnamRisk": "Vietnam risk research",
     "portfolio": "Account holdings",
     "alphaZoo": "Factor research",
     "settings": "Settings",

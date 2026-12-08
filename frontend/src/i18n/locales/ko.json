@@ -28,6 +28,7 @@
     "howTo": "{{feature}} 사용 방법",
     "startResearch": "리서치 도우미로 시작하기",
     "descriptions": {
+      "vietnamRisk": "출처 기반 베트남 은행 및 기업 분석",
       "agent": "리서치 질문이나 검증할 전략을 자연어로 설명하세요.",
       "reports": "완료된 백테스트를 확인하고 비교합니다.",
       "portfolio": "연결된 계좌의 잔고와 보유 자산을 모아 봅니다.",
@@ -42,6 +43,7 @@
       "researchLab": "거래 비용, 고정 매개변수의 표본 외 성과, 팩터 정의와 저장된 증거를 검증합니다."
     },
     "instructions": {
+      "vietnamRisk": "Nhập hồ sơ JSON có nguồn và kỳ báo cáo, sau đó chọn Phân tích hồ sơ. Ngưỡng là tín hiệu nghiên cứu, không phải kết luận pháp lý.",
       "reports": "먼저 도우미에게 전략 백테스트를 요청한 후 여기에서 결과를 엽니다. 대화에서 생성한 PDF 등은 원래 대화에서 다운로드하세요.",
       "portfolio": "계좌 소스를 추가하고 활성화한 후 보유 자산을 새로 고칩니다. 이 페이지는 계좌 정보를 읽기 전용으로 요약합니다.",
       "alphaZoo": "팩터 정의를 읽고 시장과 날짜 범위를 선택하여 평가하거나 비교하세요. 후보 신호는 백테스트로 검증하세요.",
@@ -56,6 +58,7 @@
     }
   },
   "layout": {
+    "vietnamRisk": "베트남 위험 분석",
     "home": "홈",
     "agent": "리서치 도우미",
     "runtime": "거래 상태",

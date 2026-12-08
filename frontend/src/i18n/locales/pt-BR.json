@@ -34,6 +34,7 @@
     "howTo": "Como usar {{feature}}",
     "startResearch": "Comece com o assistente de pesquisa",
     "descriptions": {
+      "vietnamRisk": "Análise de bancos e empresas vietnamitas com fontes",
       "agent": "Faça uma pergunta de pesquisa ou descreva uma estratégia com suas palavras.",
       "reports": "Veja e compare backtests concluídos.",
       "portfolio": "Veja saldos e posições das contas conectadas.",
@@ -48,6 +49,7 @@
       "researchLab": "Verifique custos, parâmetros fixados fora da amostra, fórmulas de fatores e evidências salvas."
     },
     "instructions": {
+      "vietnamRisk": "Nhập hồ sơ JSON có nguồn và kỳ báo cáo, sau đó chọn Phân tích hồ sơ. Ngưỡng là tín hiệu nghiên cứu, không phải kết luận pháp lý.",
       "reports": "Primeiro peça ao assistente um backtest de uma estratégia e abra os resultados aqui. Baixe PDFs e documentos gerados no chat na conversa original.",
       "portfolio": "Adicione e habilite uma fonte de conta e atualize as posições. Esta página resume os dados das contas em modo somente leitura.",
       "alphaZoo": "Leia a definição do fator e escolha mercado e período para avaliar ou comparar sinais. Valide os candidatos com um backtest.",
@@ -62,6 +64,7 @@
     }
   },
   "layout": {
+    "vietnamRisk": "Risco no Vietnã",
     "home": "Início",
     "agent": "Assistente de pesquisa",
     "runtime": "Estado das operações",
