@@ -28,6 +28,7 @@
     "howTo": "{{feature}}怎么用",
     "startResearch": "从研究助手开始",
     "descriptions": {
+      "vietnamRisk": "基于证据分析越南银行与企业",
       "agent": "用自己的话提出研究问题，或描述要回测的策略。",
       "reports": "查看并比较已完成的回测结果。",
       "portfolio": "汇总已连接账户的资金和持仓。",
@@ -42,6 +43,7 @@
       "researchLab": "检验交易成本、锁定参数的样本外表现、因子定义和已保存的研究证据。"
     },
     "instructions": {
+      "vietnamRisk": "Nhập hồ sơ JSON có nguồn và kỳ báo cáo, sau đó chọn Phân tích hồ sơ. Ngưỡng là tín hiệu nghiên cứu, không phải kết luận pháp lý.",
       "reports": "先在研究助手中描述策略并完成回测，再到这里打开结果。聊天生成的 PDF 等文档在原对话中下载。",
       "portfolio": "先添加并启用账户来源，再刷新获取持仓。此页为账户数据的只读汇总。",
       "alphaZoo": "先看因子定义，再选择市场和日期范围进行评测或比较。候选信号还需经过回测验证。",
@@ -56,6 +58,7 @@
     }
   },
   "layout": {
+    "vietnamRisk": "越南风险研究",
     "home": "首页",
     "agent": "研究助手",
     "runtime": "交易状态",

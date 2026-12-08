@@ -34,6 +34,7 @@
     "howTo": "Cara menggunakan {{feature}}",
     "startResearch": "Mulai dengan asisten riset",
     "descriptions": {
+      "vietnamRisk": "Analisis bank dan perusahaan Vietnam dengan sumber",
       "agent": "Ajukan pertanyaan riset atau jelaskan strategi dengan kata-kata sendiri.",
       "reports": "Lihat dan bandingkan backtest yang telah selesai.",
       "portfolio": "Lihat saldo dan posisi dari akun yang terhubung.",
@@ -48,6 +49,7 @@
       "researchLab": "Periksa biaya, parameter terkunci di luar sampel, rumus faktor, dan bukti tersimpan."
     },
     "instructions": {
+      "vietnamRisk": "Nhập hồ sơ JSON có nguồn và kỳ báo cáo, sau đó chọn Phân tích hồ sơ. Ngưỡng là tín hiệu nghiên cứu, không phải kết luận pháp lý.",
       "reports": "Minta asisten melakukan backtest strategi terlebih dahulu, lalu buka hasilnya di sini. Unduh PDF dan dokumen yang dibuat di chat dari percakapan asal.",
       "portfolio": "Tambahkan dan aktifkan sumber akun, lalu perbarui posisi. Halaman ini merangkum data akun dalam mode baca saja.",
       "alphaZoo": "Baca definisi faktor, lalu pilih pasar dan rentang tanggal untuk mengevaluasi atau membandingkan sinyal. Validasi kandidat dengan backtest.",
@@ -62,6 +64,7 @@
     }
   },
   "layout": {
+    "vietnamRisk": "Riset risiko Vietnam",
     "home": "Beranda",
     "agent": "Asisten riset",
     "runtime": "Status perdagangan",

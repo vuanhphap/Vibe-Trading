@@ -71,6 +71,10 @@
   <a href="#-quick-start"><img src="assets/pip-install.svg" height="45" alt="pip install vibe-trading-ai"></a>
 </p>
 
+## Vietnam Risk Research (fork extension)
+
+The research-only Vietnamese workspace at `/vietnam-risk` supports evidence-linked bank and company screening, annual public macro data, and report export. [Architecture, scope and setup](guides/VIETNAM_RISK.md).
+
 ## 📰 News
 
 - **2026-12-07** 🧹 **Leaner skill catalog and a dependency security refresh** — Four overlapping skills are merged into the skill that covers the same ground (`earnings-forecast` → `earnings-revision`, `macro-analysis` → `global-macro`, `perp-funding-basis` → `crypto-derivatives`, `sec-edgar` → `edgar-sec-filings`), leaving 87; a saved swarm spec that names an old skill should use the new name. Every skill now has a one-line English description, and on a smaller context window the system prompt lists first sentences or names only, never dropping a skill. The first `load_skill` read lists the skill's reference files, and skills no longer tell the agent to `pip install` packages. Python, Web UI, desktop and wiki dependencies are refreshed to clear open Dependabot alerts; the Python lock moves to openai 3.x. [#2507](https://github.com/HKUDS/Vibe-Trading/pull/2507) · [#2508](https://github.com/HKUDS/Vibe-Trading/pull/2508)

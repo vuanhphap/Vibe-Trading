@@ -28,6 +28,7 @@
     "howTo": "{{feature}}の使い方",
     "startResearch": "リサーチアシスタントから始める",
     "descriptions": {
+      "vietnamRisk": "出典付きでベトナムの銀行と企業を分析",
       "agent": "調べたいことや検証したい戦略を自分の言葉で伝えます。",
       "reports": "完了したバックテストを確認・比較します。",
       "portfolio": "接続した口座の残高と保有資産をまとめて確認します。",
@@ -42,6 +43,7 @@
       "researchLab": "取引コスト、固定パラメータによるサンプル外成績、ファクター定義と保存済み証拠を検証します。"
     },
     "instructions": {
+      "vietnamRisk": "Nhập hồ sơ JSON có nguồn và kỳ báo cáo, sau đó chọn Phân tích hồ sơ. Ngưỡng là tín hiệu nghiên cứu, không phải kết luận pháp lý.",
       "reports": "まずアシスタントに戦略のバックテストを依頼し、ここで結果を開きます。会話で作成した PDF などは元の会話からダウンロードします。",
       "portfolio": "口座ソースを追加して有効にし、保有資産を更新します。このページは口座情報の読み取り専用の概要です。",
       "alphaZoo": "因子の定義を読み、市場と期間を選んで評価・比較します。候補のシグナルはバックテストで検証してください。",
@@ -56,6 +58,7 @@
     }
   },
   "layout": {
+    "vietnamRisk": "ベトナムリスク調査",
     "home": "ホーム",
     "agent": "リサーチアシスタント",
     "runtime": "取引の状態",
